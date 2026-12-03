@@ -35,7 +35,7 @@ Hey! I'm **Durgesh**, a B.Tech CSE (AI & ML) student at **Sandip University**.
 
 <img src="https://github-readme-stats.vercel.app/api?username=durgesh401td-rgb&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff8a3d&icon_color=ff8a3d&text_color=e6edf3" width="100%" alt="GitHub stats">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=durgesh401td-rgb&hide_border=true&background=0D1117&ring=FF8A3D&fire=FF8A3D&currStreakLabel=FF8A3D&sideLabels=E6EDF3&dates=9DA7B3" width="100%" alt="GitHub streak">
+<img src="https://github-readme-streak-stats.herokuapp.com?user=dev401-24&hide_border=true&background=0D1117&ring=FF8A3D&fire=FF8A3D&currStreakLabel=FF8A3D&sideLabels=E6EDF3&dates=9DA7B3" width="100%" alt="GitHub streak">
 
 </td>
 </tr>
