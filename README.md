@@ -6,7 +6,7 @@
 
 *Curious mind. Creative code. Limitless possibilities.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-durgesh401td--rgb-111111?style=flat&logo=github&logoColor=white)](https://github.com/durgesh401td-rgb)
+[![GitHub](https://img.shields.io/badge/GitHub-durgesh401td--rgb-111111?style=flat&logo=github&logoColor=white)](https://github.com/dev401-24)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-sonar-a32974453)
 
 </div>
